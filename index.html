@@ -86,7 +86,7 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
 /* Hero */
 .hero { padding: 8px 0 var(--pad); }
 .hero .row { align-items: stretch; gap: 32px 64px; }
-.hero-main { flex: 2 1 540px; }
+.hero-main { flex: 2 1 540px; display: flex; flex-direction: column; }
 .hero h1 { font-size: clamp(38px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -.01em; margin-top: 18px; }
 .lede { font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; max-width: 36em; margin-top: 24px; }
 .panel { flex: 1 1 300px; border: 1px solid var(--rose); padding: 24px 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
@@ -103,8 +103,10 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
 .who-name { font-family: var(--serif); font-size: 26px; line-height: 1.15; margin-top: 16px; }
 .who .label { margin-top: 4px; }
 .who-bio { margin-top: 16px; font-size: 15.5px; line-height: 1.5; }
-.prev { flex: 1 1 100%; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 15.5px; color: var(--muted); }
-.prev .label { margin-right: 14px; }
+.prev { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 15.5px; color: var(--muted); }
+.prev.also { margin-top: 8px; padding-top: 0; border-top: 0; }
+.lede { margin-bottom: 40px; }
+.prev .label { display: inline-block; min-width: 6.5em; margin-right: 8px; }
 .retainer ul { margin-top: 14px; border-top: 1px solid var(--rule); font-size: 16px; }
 .retainer li { padding: 8px 0; border-bottom: 1px solid var(--rule); }
 .fine { font-size: 15px; line-height: 1.5; color: var(--muted); margin-top: 12px; }
@@ -253,6 +255,8 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       <p class="eyebrow">Advisory for AI and security companies</p>
       <h1>AI and security companies do real work. I make sure the right people know it.</h1>
       <p class="lede">I help venture-backed AI and security companies get understood and trusted by buyers, regulators and government.</p>
+      <p class="prev"><span class="label">Previously</span> Dreadnode · DARPA AI Cyber Challenge · Deloitte Global · R Street Institute</p>
+      <p class="prev also"><span class="label">Writing</span> <a href="https://warontherocks.com/spains-huawei-deal-is-a-wake-up-call-for-u-s-federal-procurement-reform/">War on the Rocks</a> · <a href="https://machinespeed.techpointe.ai/">Machine Speed</a></p>
     </div>
     <aside class="panel" aria-label="About Daria Bahrami">
       <div>
@@ -261,14 +265,13 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
           <p class="who-name">Daria Bahrami</p>
           <p class="label">Founder &amp; Principal</p>
         </div>
-        <p class="who-bio">I built the policy function at Dreadnode and was lead technical advisor to DARPA's AI Cyber Challenge, where I ran partner engagement with Anthropic, Google, Microsoft and OpenAI.</p>
+        <p class="who-bio">I've done this work from the inside. At Dreadnode I built the policy function and wrote the federal proposals. At DARPA's AI Cyber Challenge I brought Anthropic, Google, Microsoft and OpenAI in as partners.</p>
       </div>
       <div>
         <a class="btn block" href="mailto:daria@techpointe.ai?subject=techpointe%20intro">Start a conversation</a>
         <p class="fine">The first call is free.</p>
       </div>
     </aside>
-    <p class="prev"><span class="label">Previously</span> Dreadnode · DARPA AI Cyber Challenge · Deloitte Global · R Street Institute</p>
   </div>
 </div>
 
@@ -298,10 +301,6 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
         <h2 class="name" id="about-h" style="margin-top: 10px">techpointe</h2>
       </div>
       <p class="tagline">The name is short for the tech policy intersect: where a company's technology meets the rules, buyers and politics that decide its future.</p>
-    </div>
-    <div class="row bio">
-      <p>Earlier, I was Lead Cyber Threat Intelligence Analyst at Deloitte Global and cyber program manager at the R Street Institute. I've written on <a href="https://warontherocks.com/spains-huawei-deal-is-a-wake-up-call-for-u-s-federal-procurement-reform/">federal procurement for War on the Rocks</a>.</p>
-      <p>I also run <a href="https://machinespeed.techpointe.ai/">Machine Speed</a>, a daily board tracking AI and cyber developments, with every item linked to its source.</p>
     </div>
   </div>
 </section>
