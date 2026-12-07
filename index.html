@@ -126,6 +126,11 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
 .tagline { flex: 2 1 480px; font-family: var(--serif); font-size: clamp(20px, 1.8vw, 23px); line-height: 1.4; }
 .bio { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--rule); gap: 14px 64px; }
 .bio p { flex: 1 1 300px; }
+.pubs { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--rule); gap: 28px 64px; }
+.pubs > div { flex: 1 1 320px; }
+.pubs ul { margin-top: 10px; font-size: 16px; line-height: 1.4; }
+.pubs li { padding: 11px 0; border-bottom: 1px solid var(--rule); }
+.pubs .meta { display: block; margin-top: 3px; font-family: var(--mono); font-size: 12.5px; letter-spacing: .04em; color: var(--muted); }
 
 /* Ways to work together */
 .offers { gap: 24px; margin-top: 32px; align-items: stretch; }
@@ -145,10 +150,12 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
 .retainer h3 { font-size: 28px; line-height: 1.15; margin-top: 8px; }
 .retainer .price { font-family: var(--mono); font-size: 14px; color: var(--muted); margin-top: 6px; }
 .retainer p + p { margin-top: 14px; }
+.retainer h3 + p { margin-top: 12px; }
 .retainer .price + p { margin-top: 14px; }
 .combine { margin-top: 36px; padding: 20px 24px; background: var(--lavender); font-family: var(--serif); font-size: clamp(19px, 1.7vw, 21px); line-height: 1.4; }
 .terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 14px 28px; margin-top: 36px; padding: 18px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 15px; line-height: 1.5; }
 .terms dt { font-weight: 600; }
+.rates { margin-top: 28px; font-size: 16px; color: var(--muted); }
 .terms dd { margin-top: 2px; color: var(--muted); }
 
 /* How I work */
@@ -255,8 +262,7 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       <p class="eyebrow">Advisory for AI and security companies</p>
       <h1>AI and security companies do real work. I make sure the right people know it.</h1>
       <p class="lede">I help venture-backed AI and security companies get understood and trusted by buyers, regulators and government.</p>
-      <p class="prev"><span class="label">Previously</span> Dreadnode · DARPA AI Cyber Challenge · Deloitte Global · R Street Institute</p>
-      <p class="prev also"><span class="label">Writing</span> <a href="https://warontherocks.com/spains-huawei-deal-is-a-wake-up-call-for-u-s-federal-procurement-reform/">War on the Rocks</a> · <a href="https://machinespeed.techpointe.ai/">Machine Speed</a></p>
+      <p class="prev"><span class="label">Previously</span> Dreadnode · DARPA AI Cyber Challenge · Deloitte Global · R Street Institute · National Geographic Society</p>
     </div>
     <aside class="panel" aria-label="About Daria Bahrami">
       <div>
@@ -302,6 +308,28 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       </div>
       <p class="tagline">The name is short for the tech policy intersect: where a company's technology meets the rules, buyers and politics that decide its future.</p>
     </div>
+    <div class="row pubs">
+      <div>
+        <p class="label">Selected writing</p>
+        <ul>
+          <li>The End of the Gray Zone? How AI-Enabled Cyber Rivals Kinetic Capabilities<span class="meta">Harvard Technology &amp; National Security Journal · 2026</span></li>
+          <li><a href="https://warontherocks.com/spains-huawei-deal-is-a-wake-up-call-for-u-s-federal-procurement-reform/">Spain's Huawei Deal is a Wake-Up Call for U.S. Federal Procurement Reform</a><span class="meta">War on the Rocks · 2025</span></li>
+          <li>Top 10 AI Words to Watch (And Why Half of Them Do Not Have Real Definitions Yet)<span class="meta">United States Cybersecurity Magazine · 2025</span></li>
+          <li>From Compute to Congress<span class="meta">Dreadnode · 2025–2026</span></li>
+          <li><a href="https://machinespeed.techpointe.ai/">Machine Speed</a><span class="meta">AI and cyber policy board and newsletter · 2025–present</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Selected talks</p>
+        <ul>
+          <li>Keynote: At the Edge: The Rising Cost of Our Cyber Pain Threshold<span class="meta">Ringzer0 COUNTERMEASURE · 2026</span></li>
+          <li>Data Governance for AI and Healthcare<span class="meta">Atlantic Council · 2026</span></li>
+          <li>Anticipating AI Regulations: Governing Agents Ahead of Time<span class="meta">Zenity webinar · 2026</span></li>
+          <li>Inside the AI Action Plan<span class="meta">CyberScoop Safe Mode podcast · 2025</span></li>
+          <li>Guest lectures on AI security and cyber policy<span class="meta">American University · 2025, 2026</span></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -314,17 +342,17 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       <div class="offer lead">
         <div class="offer-head">
           <h3>Sprint</h3>
-          <p class="terms-line">$12,500 fixed · delivered in two weeks · one track · half upfront</p>
+          <p class="terms-line">$12,500 fixed · delivered in two weeks</p>
         </div>
         <div class="row tracks">
-          <p><strong>Messaging:</strong> the company's core story, written down, and the briefings your team will give from it.</p>
-          <p><strong>Procurement:</strong> a map of the government buyers worth pursuing, a memo on how to reach them, and a list of what could block the sale.</p>
+          <p><strong>Messaging track:</strong> the company's core story, written down, and the briefings your team will give from it.</p>
+          <p><strong>Procurement track:</strong> a map of the government buyers worth pursuing, a memo on how to reach them, and a list of what could block the sale.</p>
         </div>
       </div>
       <div class="offer side">
         <p class="eyebrow">For funds</p>
         <h3>Quarterly portfolio briefing</h3>
-        <p>What changed in AI and cyber policy, and what it means for your holdings. Diligence days and three-sprint packs too.</p>
+        <p>What changed in AI and cyber policy, and what it means for your holdings.</p>
       </div>
     </div>
 
@@ -332,7 +360,6 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       <article class="retainer">
         <p class="num">01 · Retainer</p>
         <h3>Public trust</h3>
-        <p class="price">Monthly · quoted after a scoping call</p>
         <p>Policymakers, journalists and enterprise buyers understand what you do and trust it.</p>
         <ul>
           <li>The core story, written down</li>
@@ -344,7 +371,6 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       <article class="retainer">
         <p class="num">02 · Retainer</p>
         <h3>Policy and standards</h3>
-        <p class="price">Monthly · quoted after a scoping call</p>
         <p>You know which rules are coming, and your expertise reaches the people writing them.</p>
         <ul>
           <li>A monthly note on what changed</li>
@@ -356,7 +382,6 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       <article class="retainer">
         <p class="num">03 · Retainer</p>
         <h3>Regulatory readiness</h3>
-        <p class="price">Monthly, or a fixed fee per workstream</p>
         <p>I find the rule or attestation that would stall a deal and get it handled first.</p>
         <ul>
           <li>A quarterly register of the rules that affect you</li>
@@ -367,7 +392,6 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
       <article class="retainer">
         <p class="num">04 · Retainer</p>
         <h3>Federal go-to-market</h3>
-        <p class="price">Monthly · quoted after a scoping call</p>
         <p>Conversations and pilots with the Department of War, CISA, DARPA, the national labs and the primes, sooner than you'd get them alone.</p>
         <ul>
           <li>A map of the offices and programs worth pursuing</li>
@@ -379,12 +403,7 @@ section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top:
     </div>
     <p class="combine">Most companies need more than one. Selling to government usually takes federal go-to-market and public trust work together. Raising a round usually calls for regulatory readiness. A new category with unwritten rules calls for policy and standards.</p>
 
-    <dl class="terms" id="terms" aria-label="Terms">
-      <div><dt>Retainers</dt><dd>Billed monthly in advance · 3-month term, then monthly · 30 days' notice</dd></div>
-      <div><dt>Projects</dt><dd>Fixed fee, quoted after a 1-hour scoping call</dd></div>
-      <div><dt>Advisory days</dt><dd>Boards, offsites, diligence · day rate</dd></div>
-      <div><dt>Speaking</dt><dd>Quoted by event</dd></div>
-    </dl>
+    <p class="rates">I also take fixed-fee projects, advisory days and speaking engagements. <a href="mailto:daria@techpointe.ai?subject=techpointe%20rates">Email me for rates and terms</a>.</p>
   </div>
 </section>
 
