@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>techpointe · Advisory for AI and security companies</title>
-<meta name="description" content="Advisory for venture-backed AI and security companies: clear messaging, policy and standards, regulatory readiness and selling to the federal government.">
+<meta name="description" content="Advisory for venture-backed AI and security companies: policy positioning, market intelligence, regulatory readiness and selling to the federal government.">
 <link rel="canonical" href="https://techpointe.ai/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="techpointe">
 <meta property="og:title" content="techpointe · Advisory for AI and security companies">
-<meta property="og:description" content="AI and security companies do real work. I make sure the right people know it.">
+<meta property="og:description" content="Policy positioning and market intelligence for AI and security companies.">
 <meta property="og:url" content="https://techpointe.ai/">
 <meta property="og:image" content="https://techpointe.ai/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,7 +24,7 @@
   "name": "techpointe",
   "url": "https://techpointe.ai/",
   "email": "daria@techpointe.ai",
-  "description": "Strategic messaging and alignment advisory for venture-backed AI and security companies.",
+  "description": "Policy positioning and market intelligence advisory for venture-backed AI and security companies.",
   "founder": {
     "@type": "Person",
     "name": "Daria Bahrami",
@@ -33,430 +33,258 @@
 }
 </script>
 <style>
-:root {
-  --paper: #f6f3ec;
-  --ink: #1c1917;
-  --muted: #6b665e;
-  --maroon: #6d242f;
-  --maroon-deep: #5a121d;
-  --rose: #b26974;
-  --purple: #5b2ee0;
-  --lavender: #e4dbf8;
-  --rule: #d6cfc2;
-  --serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
-  --pad: clamp(40px, 5vw, 56px);
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; overflow-x: hidden; }
-a { color: var(--maroon); text-underline-offset: 3px; }
-a:hover { color: var(--purple); }
-a:focus-visible, .btn:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; text-wrap: balance; }
-p, dl, dd { margin: 0; }
-ul { margin: 0; padding: 0; list-style: none; }
-.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; position: relative; }
-.eyebrow { font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--maroon); }
-.skip { position: absolute; left: -9999px; }
-.skip:focus { left: 16px; top: 16px; background: var(--paper); padding: 8px 12px; z-index: 10; }
-section { padding: var(--pad) 0; border-top: 1px solid var(--rule); }
-section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.12; margin-top: 14px; }
-.row { display: flex; flex-wrap: wrap; gap: 28px 64px; }
-.row > * { min-width: 0; }
-
-/* Header */
-.mast { position: relative; }
-.mast-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; padding-top: 12px; padding-bottom: 4px; }
-.wordmark { font-family: var(--serif); font-size: 26px; line-height: 1; letter-spacing: .13em; color: var(--ink); text-decoration: none; white-space: nowrap; padding: 10px 0; }
-.wordmark:hover { color: var(--ink); }
-.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-size: 15px; }
-.nav a { color: var(--ink); text-decoration: none; padding: 10px 0; }
-.nav a:hover { color: var(--maroon); text-decoration: underline; }
-.nav .nav-cta { color: var(--maroon); font-weight: 600; }
-.glass { position: relative; height: 222px; overflow: hidden; }
-.glass::before { content: ""; position: absolute; left: 0; right: 0; top: 85.5px; height: 11px; box-sizing: border-box; background: var(--lavender); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
-.glass svg { position: absolute; left: 0; top: 0; display: block; }
-@media (min-width: 1140px) {
-  .mast-in { position: absolute; left: 0; right: 0; top: 0; z-index: 1; height: 86px; align-items: flex-end; flex-wrap: nowrap; padding-top: 0; padding-bottom: 10px; padding-left: 276px; }
-  .wordmark { font-size: 31px; }
-}
-
-/* Hero */
-.hero { padding: 8px 0 var(--pad); }
-.hero .row { align-items: stretch; gap: 32px 64px; }
-.hero-main { flex: 2 1 540px; display: flex; flex-direction: column; }
-.hero h1 { font-size: clamp(38px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -.01em; margin-top: 18px; }
-.lede { font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; max-width: 36em; margin-top: 24px; }
-.panel { flex: 1 1 300px; border: 1px solid var(--rose); padding: 24px 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
-.label { font-family: var(--mono); font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-.creds { margin-top: 8px; font-size: 15.5px; line-height: 1.45; }
-.creds li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
-.creds li:last-child { border-bottom: 0; padding-bottom: 0; }
-.btn { display: inline-block; background: var(--maroon-deep); color: var(--paper); font-weight: 600; font-size: 16px; text-decoration: none; padding: 14px 24px; border-radius: 2px; }
-.btn:hover { background: var(--purple); color: #fff; }
-.btn.block { display: block; text-align: center; }
-.btn.ghost { background: transparent; color: var(--maroon-deep); border: 1.5px solid var(--maroon-deep); padding: 11px 20px; font-size: 15px; }
-.btn.ghost:hover { background: var(--maroon-deep); color: var(--paper); }
-.who img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 2px; display: block; }
-.who-name { font-family: var(--serif); font-size: 26px; line-height: 1.15; margin-top: 16px; }
-.who .label { margin-top: 4px; }
-.who-bio { margin-top: 16px; font-size: 15.5px; line-height: 1.5; }
-.prev { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 15.5px; color: var(--muted); }
-.prev.also { margin-top: 8px; padding-top: 0; border-top: 0; }
-.lede { margin-bottom: 40px; }
-.prev .label { display: inline-block; min-width: 6.5em; margin-right: 8px; }
-.retainer ul { margin-top: 14px; border-top: 1px solid var(--rule); font-size: 16px; }
-.retainer li { padding: 8px 0; border-bottom: 1px solid var(--rule); }
-.fine { font-size: 15px; line-height: 1.5; color: var(--muted); margin-top: 12px; }
-
-/* Where I help */
-.fit-intro, .fit-list { flex: 1 1 380px; }
-.fit-intro p { margin-top: 18px; }
-.callout { padding: 16px 20px; background: var(--lavender); }
-.fit-list { border-top: 1px solid var(--rule); align-self: flex-start; }
-.fit-list li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
-
-/* About */
-.about-top { align-items: flex-end; gap: 16px 64px; }
-.about-top > div { flex: 1 1 280px; }
-.about .name { font-size: clamp(34px, 4vw, 44px); line-height: 1.1; margin-top: 0; }
-.about .role { margin-top: 10px; }
-.tagline { flex: 2 1 480px; font-family: var(--serif); font-size: clamp(20px, 1.8vw, 23px); line-height: 1.4; }
-.bio { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--rule); gap: 14px 64px; }
-.bio p { flex: 1 1 300px; }
-.pubs { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--rule); gap: 28px 64px; }
-.pubs > div { flex: 1 1 320px; }
-.pubs ul { margin-top: 10px; font-size: 16px; line-height: 1.4; }
-.pubs li { padding: 11px 0; border-bottom: 1px solid var(--rule); }
-.pubs .meta { display: block; margin-top: 3px; font-family: var(--mono); font-size: 12.5px; letter-spacing: .04em; color: var(--muted); }
-
-/* Ways to work together */
-.offers { gap: 24px; margin-top: 32px; align-items: stretch; }
-.offer { border: 1px solid var(--rose); padding: 26px 28px; }
-.offer.lead { flex: 2 1 540px; border: 2px solid var(--maroon-deep); }
-.offer.side { flex: 1 1 280px; }
-.offer-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; }
-.offer h3 { font-size: 30px; line-height: 1.15; }
-.offer.side h3 { font-size: 26px; margin-top: 8px; }
-.offer.side p:last-child { margin-top: 10px; font-size: 16px; }
-.terms-line { font-weight: 600; }
-.tracks { gap: 14px 32px; margin-top: 16px; }
-.tracks p { flex: 1 1 220px; }
-.retainers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px 28px; margin-top: 44px; }
-.retainer { border-top: 2px solid var(--ink); padding-top: 18px; }
-.retainer .num { font-family: var(--mono); font-size: 14px; color: var(--maroon); letter-spacing: .1em; }
-.retainer h3 { font-size: 28px; line-height: 1.15; margin-top: 8px; }
-.retainer .price { font-family: var(--mono); font-size: 14px; color: var(--muted); margin-top: 6px; }
-.retainer p + p { margin-top: 14px; }
-.retainer h3 + p { margin-top: 12px; }
-.retainer .price + p { margin-top: 14px; }
-.combine { margin-top: 36px; padding: 20px 24px; background: var(--lavender); font-family: var(--serif); font-size: clamp(19px, 1.7vw, 21px); line-height: 1.4; }
-.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 14px 28px; margin-top: 36px; padding: 18px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 15px; line-height: 1.5; }
-.terms dt { font-weight: 600; }
-.rates { margin-top: 28px; font-size: 16px; color: var(--muted); }
-.terms dd { margin-top: 2px; color: var(--muted); }
-
-/* How I work */
-.guards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 24px 32px; margin-top: 28px; font-size: 16px; }
-.guards > div { border-top: 2px solid var(--ink); padding-top: 14px; }
-.guards h3 { font-family: var(--sans); font-weight: 600; font-size: 18px; }
-.guards p { margin-top: 6px; }
-
-/* Contact */
-.contact { padding-bottom: 40px; }
-.contact .row { gap: 24px; margin-top: 28px; align-items: stretch; }
-.box { flex: 1 1 300px; padding: 24px 26px; }
-.box.mail-box { border: 2px solid var(--maroon-deep); }
-.box.signup { background: var(--lavender); }
-.mail { display: inline-block; font-family: var(--mono); font-size: clamp(19px, 2vw, 24px); overflow-wrap: anywhere; }
-.signup .btn { margin-top: 14px; }
-
-/* Footer */
-.foot { border-top: 1px solid var(--rule); padding: 20px 0 28px; }
-.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; font-size: 14px; color: var(--muted); }
-.foot a { color: var(--muted); }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-}
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #f6f3ec; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; top: 0; background: #1c1917; color: #f6f3ec; padding: 12px 16px; font: 600 15px/1 Inter, system-ui, sans-serif; z-index: 10; }
+.skip:focus { left: 8px; top: 8px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div style="background: #f6f3ec; color: #1c1917; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.6">
 
-<header class="mast">
-  <div class="wrap mast-in">
-    <a class="wordmark" href="/" aria-label="Techpointe home">TECHPOINTE</a>
-    <nav class="nav" aria-label="Main">
-      <a href="#fit">Where I help</a>
-      <a href="#about">About</a>
-      <a href="#work">Work together</a>
-      <a href="https://machinespeed.techpointe.ai/">Machine Speed&nbsp;↗</a>
-      <a class="nav-cta" href="#contact">Contact</a>
-    </nav>
-  </div>
-  <div class="glass" aria-hidden="true">
-    <div class="wrap">
-      <svg width="280" height="222" viewBox="96 234 280 222" focusable="false">
-        <rect x="96" y="318" width="280" height="14" fill="#f6f3ec"/>
-        <polygon points="-16,320.5 169,320.5 165.5,324 168,326.5 163,329.5 -16,329.5" fill="#e4dbf8"/><path d="M-16,320.5 L169,320.5 M-16,329.5 L163,329.5" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="1024,320.5 275,320.5 278,323.5 275.5,326 281,329.5 1024,329.5" fill="#e4dbf8"/><path d="M1024,320.5 L275,320.5 M1024,329.5 L281,329.5" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <path d="M152,320.5 L149,329.5 M133,320.5 L135,326 M291,320.5 L294.5,329.5 M311,324 L309,329.5 M336,320.5 L337.5,325" stroke="#1c1917" stroke-width="1.75" fill="none" stroke-linecap="round"/>
-        <polygon points="172.7,321.6 188.5,323.9 184.2,329.3 184.3,332.4 168.5,330.1 172.7,325.2" fill="#e4dbf8"/><path d="M172.7,321.6 L188.5,323.9 M168.5,330.1 L184.3,332.4" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="188.6,327.1 196.9,332.7 193.1,337.4 194.4,341.9 186.1,336.3 189.6,332" fill="#e4dbf8"/><path d="M188.6,327.1 L196.9,332.7 M186.1,336.3 L194.4,341.9" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="252.9,324.9 272.6,321.4 270.2,327.9 271.2,330.8 257.4,333.2 256.9,327.7" fill="#e4dbf8"/><path d="M252.9,324.9 L272.6,321.4 M257.4,333.2 L271.2,330.8" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="242.9,334.8 248.4,330.5 251.7,335.5 256.3,335.7 246,343.7 245.4,337.3" fill="#e4dbf8"/><path d="M242.9,334.8 L248.4,330.5 M246,343.7 L256.3,335.7" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="193,347.6 202.9,366.2 197.8,369.4 197.3,374.8 182.7,347.4 189.7,348.8" fill="#e4dbf8"/><path d="M193,347.6 L202.9,366.2 M182.7,347.4 L197.3,374.8" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="221.9,359.8 242,362.2 246.1,376.3 221.8,375.2" fill="#7a2133"/>
-        <polygon points="257.1,375.4 281.1,355.6 257.5,355.5" fill="#5b2ee0"/>
-        <polygon points="172.7,343.3 178.2,353.5 168.3,365.1 161.7,353.8" fill="none" stroke="#1c1917" stroke-width="2"/>
-        <polygon points="199.6,385.6 205.6,408.9 213.4,392.4" fill="none" stroke="#1c1917" stroke-width="2"/>
-        <polygon points="239.5,393.9 249.5,412.9 252.5,402.2" fill="#8f6fe0"/>
-        <polygon points="272.7,391.6 290.3,376.8 291.1,384 293,386.3 281.5,395.9 278,391.7" fill="#e4dbf8"/><path d="M272.7,391.6 L290.3,376.8 M281.5,395.9 L293,386.3" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="165.7,376 149.9,387.9 150.2,381.2" fill="#b26974"/>
-        <polygon points="296.2,354.6 306.1,348.1 313.3,352.9 302,361.5" fill="none" stroke="#1c1917" stroke-width="2"/>
-        <polygon points="268.8,407.1 277.3,423.8 271.1,422.4" fill="#3b1f7a"/>
-        <polygon points="182.5,408.8 176.6,423 183.9,419.7" fill="#7a2133"/>
-        <polygon points="143.4,398.4 134.2,402.5 141.6,404.5" fill="#5b2ee0"/>
-        <polygon points="223.4,421.9 222,432.1 226.2,428.7" fill="none" stroke="#1c1917" stroke-width="2"/>
-        <polygon points="299.7,408.1 304.9,400.7 309.5,404.6 314,403.4 305.4,415.7 302.9,409.7" fill="#e4dbf8"/><path d="M299.7,408.1 L304.9,400.7 M305.4,415.7 L314,403.4" stroke="#1c1917" stroke-width="2" fill="none"/>
-        <polygon points="245,430.6 250.1,438 250.7,431.2" fill="#b26974"/>
-        <polygon points="161.5,428.7 157.6,436.8 163.8,434" fill="none" stroke="#1c1917" stroke-width="2"/>
-        <polygon points="321.9,379.1 330.1,379.4 327.2,376.4" fill="#8f6fe0"/>
-        <polygon points="287.6,430.1 295,434.9 292.1,435.8" fill="#5b2ee0"/>
-        <polygon points="130.3,370.7 123.5,372.5 128.3,374.7" fill="#7a2133"/>
-        <polygon points="195.6,442.2 200.1,444.3 198.5,440.9" fill="#3b1f7a"/>
-        <polygon points="336.8,408.6 334.9,413.3 337.3,412.2" fill="#7a2133"/>
-        <polygon points="119.5,419.4 114.7,418.1 116.8,421.2" fill="#8f6fe0"/>
-        <polygon points="263.5,446 265.2,451.7 263.4,450.9" fill="#5b2ee0"/>
-        <polygon points="344.3,353.5 348,351 344.6,350.6" fill="#b26974"/>
-        <polygon points="258.1,310.2 267.4,297.1 255.6,300.2" fill="#5b2ee0"/>
-        <polygon points="287.8,301.8 294.9,290.5 288.2,292.2" fill="none" stroke="#1c1917" stroke-width="2"/>
-        <polygon points="308,311.3 317.2,305.6 316.7,309.2" fill="#7a2133"/>
-        <polygon points="329.4,293 333,289.5 329.2,289.8" fill="#8f6fe0"/>
-        <polygon points="161,306.6 153.3,304.5 156.8,309.5" fill="#b26974"/>
-        <polygon points="139.2,298.7 134.9,297 135.9,299.2" fill="#3b1f7a"/>
-        <g transform="translate(199 290.6) rotate(-23)">
-        <rect x="14" y="-6" width="9" height="12" rx="2" fill="#3d0c14"/>
-        <rect x="22" y="-2.2" width="60" height="4.4" rx="2.2" fill="#1c1917"/>
-        <rect x="72" y="-4.2" width="24" height="8.4" rx="4.2" fill="#1c1917"/>
-        <circle cx="99" cy="0" r="4.6" fill="#1c1917"/>
-        <rect x="-15" y="-40" width="30" height="80" fill="#5a121d"/>
-        <rect x="-18.5" y="-46" width="37" height="14" rx="5" fill="#5a121d"/>
-        <rect x="-18.5" y="32" width="37" height="14" rx="5" fill="#5a121d"/>
-        <rect x="-15" y="-24" width="30" height="3.2" fill="#b26974"/>
-        <rect x="-15" y="20.8" width="30" height="3.2" fill="#b26974"/>
-        </g>
-      </svg>
-    </div>
-  </div>
+<header style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 28px clamp(24px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 40px">
+<a href="/" aria-label="Techpointe home" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 26px; line-height: 1; letter-spacing: 0.13em; text-decoration: none; padding: 10px 0">TECHPOINTE</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 36px; font-size: 15px">
+<a href="#offer" style="text-decoration: none; padding: 10px 0">Services</a>
+<a href="#work" style="text-decoration: none; padding: 10px 0">Work together</a>
+<a href="#about" style="text-decoration: none; padding: 10px 0">About</a>
+<a href="https://machinespeed.techpointe.ai/" style="text-decoration: none; padding: 10px 0">Machine Speed ↗</a>
+<a href="#contact" style="text-decoration: none; padding: 10px 0; color: #6d242f; font-weight: 600">Contact</a>
+</nav>
 </header>
+
+<div aria-hidden="true" style="display: flex; align-items: flex-start">
+<div style="flex: 0 0 max(24px, calc((100% - 1160px) / 2)); box-sizing: border-box; height: 11px; margin-top: 85.5px; background: #e4dbf8; border-top: 2px solid #1c1917; border-bottom: 2px solid #1c1917"></div>
+<svg width="280" height="222" viewBox="96 234 280 222" focusable="false" aria-hidden="true" style="flex: 0 0 280px; display: block">
+<rect x="96" y="318" width="280" height="14" fill="#f6f3ec"></rect>
+<polygon points="-16,320.5 169,320.5 165.5,324 168,326.5 163,329.5 -16,329.5" fill="#e4dbf8"></polygon><path d="M-16,320.5 L169,320.5 M-16,329.5 L163,329.5" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="1024,320.5 275,320.5 278,323.5 275.5,326 281,329.5 1024,329.5" fill="#e4dbf8"></polygon><path d="M1024,320.5 L275,320.5 M1024,329.5 L281,329.5" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<path d="M152,320.5 L149,329.5 M133,320.5 L135,326 M291,320.5 L294.5,329.5 M311,324 L309,329.5 M336,320.5 L337.5,325" stroke="#1c1917" stroke-width="1.75" fill="none" stroke-linecap="round"></path>
+<polygon points="172.7,321.6 188.5,323.9 184.2,329.3 184.3,332.4 168.5,330.1 172.7,325.2" fill="#e4dbf8"></polygon><path d="M172.7,321.6 L188.5,323.9 M168.5,330.1 L184.3,332.4" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="188.6,327.1 196.9,332.7 193.1,337.4 194.4,341.9 186.1,336.3 189.6,332" fill="#e4dbf8"></polygon><path d="M188.6,327.1 L196.9,332.7 M186.1,336.3 L194.4,341.9" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="252.9,324.9 272.6,321.4 270.2,327.9 271.2,330.8 257.4,333.2 256.9,327.7" fill="#e4dbf8"></polygon><path d="M252.9,324.9 L272.6,321.4 M257.4,333.2 L271.2,330.8" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="242.9,334.8 248.4,330.5 251.7,335.5 256.3,335.7 246,343.7 245.4,337.3" fill="#e4dbf8"></polygon><path d="M242.9,334.8 L248.4,330.5 M246,343.7 L256.3,335.7" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="193,347.6 202.9,366.2 197.8,369.4 197.3,374.8 182.7,347.4 189.7,348.8" fill="#e4dbf8"></polygon><path d="M193,347.6 L202.9,366.2 M182.7,347.4 L197.3,374.8" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="221.9,359.8 242,362.2 246.1,376.3 221.8,375.2" fill="#7a2133"></polygon>
+<polygon points="257.1,375.4 281.1,355.6 257.5,355.5" fill="#5b2ee0"></polygon>
+<polygon points="172.7,343.3 178.2,353.5 168.3,365.1 161.7,353.8" fill="none" stroke="#1c1917" stroke-width="2"></polygon>
+<polygon points="199.6,385.6 205.6,408.9 213.4,392.4" fill="none" stroke="#1c1917" stroke-width="2"></polygon>
+<polygon points="239.5,393.9 249.5,412.9 252.5,402.2" fill="#8f6fe0"></polygon>
+<polygon points="272.7,391.6 290.3,376.8 291.1,384 293,386.3 281.5,395.9 278,391.7" fill="#e4dbf8"></polygon><path d="M272.7,391.6 L290.3,376.8 M281.5,395.9 L293,386.3" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="165.7,376 149.9,387.9 150.2,381.2" fill="#b26974"></polygon>
+<polygon points="296.2,354.6 306.1,348.1 313.3,352.9 302,361.5" fill="none" stroke="#1c1917" stroke-width="2"></polygon>
+<polygon points="268.8,407.1 277.3,423.8 271.1,422.4" fill="#3b1f7a"></polygon>
+<polygon points="182.5,408.8 176.6,423 183.9,419.7" fill="#7a2133"></polygon>
+<polygon points="143.4,398.4 134.2,402.5 141.6,404.5" fill="#5b2ee0"></polygon>
+<polygon points="223.4,421.9 222,432.1 226.2,428.7" fill="none" stroke="#1c1917" stroke-width="2"></polygon>
+<polygon points="299.7,408.1 304.9,400.7 309.5,404.6 314,403.4 305.4,415.7 302.9,409.7" fill="#e4dbf8"></polygon><path d="M299.7,408.1 L304.9,400.7 M305.4,415.7 L314,403.4" stroke="#1c1917" stroke-width="2" fill="none"></path>
+<polygon points="245,430.6 250.1,438 250.7,431.2" fill="#b26974"></polygon>
+<polygon points="161.5,428.7 157.6,436.8 163.8,434" fill="none" stroke="#1c1917" stroke-width="2"></polygon>
+<polygon points="321.9,379.1 330.1,379.4 327.2,376.4" fill="#8f6fe0"></polygon>
+<polygon points="287.6,430.1 295,434.9 292.1,435.8" fill="#5b2ee0"></polygon>
+<polygon points="130.3,370.7 123.5,372.5 128.3,374.7" fill="#7a2133"></polygon>
+<polygon points="195.6,442.2 200.1,444.3 198.5,440.9" fill="#3b1f7a"></polygon>
+<polygon points="336.8,408.6 334.9,413.3 337.3,412.2" fill="#7a2133"></polygon>
+<polygon points="119.5,419.4 114.7,418.1 116.8,421.2" fill="#8f6fe0"></polygon>
+<polygon points="263.5,446 265.2,451.7 263.4,450.9" fill="#5b2ee0"></polygon>
+<polygon points="344.3,353.5 348,351 344.6,350.6" fill="#b26974"></polygon>
+<polygon points="258.1,310.2 267.4,297.1 255.6,300.2" fill="#5b2ee0"></polygon>
+<polygon points="287.8,301.8 294.9,290.5 288.2,292.2" fill="none" stroke="#1c1917" stroke-width="2"></polygon>
+<polygon points="308,311.3 317.2,305.6 316.7,309.2" fill="#7a2133"></polygon>
+<polygon points="329.4,293 333,289.5 329.2,289.8" fill="#8f6fe0"></polygon>
+<polygon points="161,306.6 153.3,304.5 156.8,309.5" fill="#b26974"></polygon>
+<polygon points="139.2,298.7 134.9,297 135.9,299.2" fill="#3b1f7a"></polygon>
+<g transform="translate(199 290.6) rotate(-23)">
+<rect x="14" y="-6" width="9" height="12" rx="2" fill="#3d0c14"></rect>
+<rect x="22" y="-2.2" width="60" height="4.4" rx="2.2" fill="#1c1917"></rect>
+<rect x="72" y="-4.2" width="24" height="8.4" rx="4.2" fill="#1c1917"></rect>
+<circle cx="99" cy="0" r="4.6" fill="#1c1917"></circle>
+<rect x="-15" y="-40" width="30" height="80" fill="#5a121d"></rect>
+<rect x="-18.5" y="-46" width="37" height="14" rx="5" fill="#5a121d"></rect>
+<rect x="-18.5" y="32" width="37" height="14" rx="5" fill="#5a121d"></rect>
+<rect x="-15" y="-24" width="30" height="3.2" fill="#b26974"></rect>
+<rect x="-15" y="20.8" width="30" height="3.2" fill="#b26974"></rect>
+</g>
+</svg>
+<div style="flex: 1 1 0; box-sizing: border-box; height: 11px; margin-top: 85.5px; background: #e4dbf8; border-top: 2px solid #1c1917; border-bottom: 2px solid #1c1917"></div>
+</div>
 
 <main id="main">
 
-<div class="hero">
-  <div class="wrap row">
-    <div class="hero-main">
-      <p class="eyebrow">Advisory for AI and security companies</p>
-      <h1>AI and security companies do real work. I make sure the right people know it.</h1>
-      <p class="lede">I help venture-backed AI and security companies get understood and trusted by buyers, regulators and government.</p>
-      <p class="prev"><span class="label">Previously</span> Dreadnode · DARPA AI Cyber Challenge · Deloitte Global · R Street Institute · National Geographic Society</p>
-    </div>
-    <aside class="panel" aria-label="About Daria Bahrami">
-      <div>
-        <div class="who">
-          <img src="daria.jpg" alt="Daria Bahrami speaking at an event" width="720" height="480">
-          <p class="who-name">Daria Bahrami</p>
-          <p class="label">Founder &amp; Principal</p>
-        </div>
-        <p class="who-bio">I've worked on both sides of tech and policy. Good security companies are getting drowned out in a crowded market, and I help them earn the trust of the buyers and agencies that decide their future. I track where the market and the politics are heading every day, so the positioning we build still holds when they shift.</p>
-      </div>
-      <div>
-        <a class="btn block" href="mailto:daria@techpointe.ai?subject=techpointe%20intro">Start a conversation</a>
-        <p class="fine">The first call is free.</p>
-      </div>
-    </aside>
-  </div>
+<section style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 48px clamp(24px, 4vw, 40px) clamp(48px, 6vw, 80px); display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #6d242f">A boutique advisory for AI and security companies</p>
+<div style="position: relative">
+<h1 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(34px, 4.1vw, 60px); line-height: 1.06; letter-spacing: -0.01em">Policy positioning and market intelligence<br>for AI and security companies.</h1>
+</div>
+<div style="margin-top: 20px; padding-top: 28px; border-top: 1px solid #d6cfc2; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px">
+<img src="daria.jpg" alt="Daria Bahrami speaking at an event" width="72" height="72" style="flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; object-fit: cover">
+<div style="flex: 0 0 auto; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 24px; line-height: 1.15">Daria Bahrami</p>
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e; white-space: nowrap">Founder &amp; Principal</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding-left: 28px; border-left: 1px solid #d6cfc2">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">Previously</p>
+<p style="margin: 0; font-size: 16px">Dreadnode · DARPA AI Cyber Challenge · Deloitte Global · R Street Institute · National Geographic Society</p>
+</div>
+</div>
+</section>
+
+<section id="offer" style="border-top: 1px solid #d6cfc2">
+<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+<h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Services</h2>
+<a href="mailto:daria@techpointe.ai?subject=techpointe%20intro" style="display: inline-block; background: #5a121d; color: #f6f3ec; font-weight: 600; font-size: 16px; padding: 14px 24px; border-radius: 2px; text-decoration: none">Start a conversation</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 32px">
+<div style="border-top: 2px solid #1c1917; padding: 32px 32px 40px 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">01</p>
+<h3 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 30px; line-height: 1.15">Policy positioning</h3>
+<p style="margin: 0; text-wrap: pretty">Where your company stands with the people who write the rules and the people who buy under them.</p>
+</div>
+<div style="border-top: 2px solid #1c1917; padding: 32px 32px 40px 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">02</p>
+<h3 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 30px; line-height: 1.15">Market intelligence</h3>
+<p style="margin: 0; text-wrap: pretty">Where the market and the politics are heading, tracked every day.</p>
+</div>
+<div style="border-top: 2px solid #1c1917; background: #e4dbf8; padding: 32px 32px 40px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #3b1f7a">Together</p>
+<h3 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 30px; line-height: 1.15">Strategy and alignment</h3>
+<p style="margin: 0; text-wrap: pretty">The two brought into one plan, so the positioning holds when the market or the politics shift.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="work">
+<div style="background: #1c1917; color: #f6f3ec">
+<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 64px">
+<h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Where I help</h2>
+<div style="display: flex; flex-direction: column">
+<article style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Public trust</h3>
+<p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Tell your story in a crowded market and stand out with distinction.</p>
+</article>
+<article style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Regulatory readiness</h3>
+<p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Align your product and services with evolving compliance requirements.</p>
+</article>
+<article style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Federal go-to-market</h3>
+<p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Map your federal plan to open opportunities in government, defense and critical infrastructure.</p>
+</article>
+<article style="border-top: 1px solid #6b665e; border-bottom: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Policy and standards</h3>
+<p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Engage the DC policy and research community through trusted think tank and university partners.</p>
+</article>
+</div>
+<p style="margin: 0; color: #c9c2b6">Best fit: Series A and B. Scope is agreed in writing before work starts.</p>
+</div>
 </div>
 
-<section id="fit" aria-labelledby="fit-h">
-  <div class="wrap row">
-    <div class="fit-intro">
-      <p class="eyebrow">Where I help</p>
-      <h2 id="fit-h">Send me a company when</h2>
-      <p class="callout"><strong>Best fit:</strong> Series A and B. Seed companies usually start with the sprint or a single advisory day.</p>
-    </div>
-    <ul class="fit-list">
-      <li>Every competitor's pitch sounds like theirs</li>
-      <li>A bad press cycle or a near-miss has the board nervous</li>
-      <li>A regulator or journalist could easily misread the product</li>
-      <li>Investors in the next round will ask about regulatory exposure</li>
-      <li>They're trying to sell to government, defense or critical infrastructure</li>
-      <li>They're selling into Europe or facing EU AI Act questions</li>
-    </ul>
-  </div>
+<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 56px">
+<h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Ways to work together</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 32px">
+<div style="box-sizing: border-box; border: 1px solid #b26974; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6d242f">$12,500 fixed · one month</p>
+<h4 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Sprint</h4>
+<p style="margin: 0; text-wrap: pretty"><strong style="font-weight: 600">Messaging:</strong> the company's core story and the briefings built from it. <strong style="font-weight: 600">Procurement:</strong> which government buyers to pursue, how to reach them and what could block the sale.</p>
+</div>
+<div style="box-sizing: border-box; border: 1px solid #b26974; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6d242f">Ongoing</p>
+<h4 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Retainer</h4>
+<p style="margin: 0; text-wrap: pretty">Continuing work in one or more of the four areas above.</p>
+</div>
+<div style="box-sizing: border-box; background: #ece7dc; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #5f5a52">For funds</p>
+<h4 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Quarterly portfolio briefing</h4>
+<p style="margin: 0; text-wrap: pretty">What changed in AI and cyber policy, and what it means for your holdings.</p>
+</div>
+</div>
+<p style="margin: 0; color: #6b665e">I also take fixed-fee projects, advisory days and speaking engagements. <a href="mailto:daria@techpointe.ai?subject=techpointe%20rates" style="color: #6d242f; font-weight: 600">Email me for rates and terms</a>.</p>
+</div>
 </section>
 
-<section id="about" class="about" aria-labelledby="about-h">
-  <div class="wrap">
-    <div class="row about-top">
-      <div>
-        <p class="eyebrow">About</p>
-        <h2 class="name" id="about-h" style="margin-top: 10px">techpointe</h2>
-      </div>
-      <p class="tagline">The name is short for the tech policy intersect: where a company's technology meets the rules, buyers and politics that decide its future.</p>
-    </div>
-    <div class="row pubs">
-      <div>
-        <p class="label">Selected writing</p>
-        <ul>
-          <li><a href="https://dash.harvard.edu/entities/publication/1fefb85d-bb10-4f2f-87f3-dc98e9c0ceef">The End of the Gray Zone? How AI-Enabled Cyber Rivals Kinetic Capabilities</a><span class="meta">Harvard Technology &amp; National Security Journal · 2026</span></li>
-          <li><a href="https://warontherocks.com/2025/08/spains-huawei-deal-is-a-wake-up-call-for-u-s-federal-procurement-reform/">Spain's Huawei Deal is a Wake-Up Call for U.S. Federal Procurement Reform</a><span class="meta">War on the Rocks · 2025</span></li>
-          <li><a href="https://www.uscybersecurity.net/csmag/top-10-ai-words-to-watch/">Top 10 AI Words to Watch (And Why Half of Them Do Not Have Real Definitions Yet)</a><span class="meta">United States Cybersecurity Magazine · 2025</span></li>
-          <li><a href="https://dreadnode.io/blog">From Compute to Congress</a><span class="meta">Dreadnode · 2025–2026</span></li>
-          <li><a href="https://machinespeed.techpointe.ai/">Machine Speed</a><span class="meta">AI and cyber policy board and newsletter · 2025–present</span></li>
-        </ul>
-      </div>
-      <div>
-        <p class="label">Selected talks</p>
-        <ul>
-          <li><a href="https://ringzer0.training/countermeasure26-keynote-by-daria-bahrami-dreadnode/">Keynote: At the Edge: The Rising Cost of Our Cyber Pain Threshold</a><span class="meta">Ringzer0 COUNTERMEASURE · 2026</span></li>
-          <li><a href="https://www.atlanticcouncil.org/event/data-governance-for-ai-and-healthcare-from-washington-to-beijing/">Data Governance for AI and Healthcare</a><span class="meta">Atlantic Council · 2026</span></li>
-          <li><a href="https://zenity.io/resources/webinars/anticipating-ai-regulations">Anticipating AI Regulations: Governing Agents Ahead of Time</a><span class="meta">Zenity webinar · 2026</span></li>
-          <li><a href="https://cyberscoop.com/radio/daria-bahrami-dreadnode-ai-action-plan/">Inside the AI Action Plan</a><span class="meta">CyberScoop Safe Mode podcast · 2025</span></li>
-          <li>Guest lectures on AI security and cyber policy<span class="meta">American University · 2025, 2026</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<section id="how" style="border-top: 1px solid #d6cfc2">
+<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
+<h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">How I work</h2>
+<div style="display: flex; flex-direction: column; gap: 40px">
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 32px 48px">
+<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">No lobbying</li>
+<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">Conflict of interest review</li>
+<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">Confidentiality</li>
+<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">One client per opportunity</li>
+</ul>
+<p style="margin: 0; max-width: 760px; color: #45413b; text-wrap: pretty">Need lobbying or other representation? I'll refer you to a firm that does it.</p>
+</div>
+</div>
 </section>
 
-<section id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <p class="eyebrow">Ways to work together</p>
-    <h2 id="work-h">Start with a sprint, or keep me on retainer</h2>
-
-    <div class="row offers" id="sprint">
-      <div class="offer lead">
-        <div class="offer-head">
-          <h3>Sprint</h3>
-          <p class="terms-line">$12,500 fixed · delivered in two weeks</p>
-        </div>
-        <div class="row tracks">
-          <p><strong>Messaging track:</strong> the company's core story, written down, and the briefings your team will give from it.</p>
-          <p><strong>Procurement track:</strong> a map of the government buyers worth pursuing, a memo on how to reach them, and a list of what could block the sale.</p>
-        </div>
-      </div>
-      <div class="offer side">
-        <p class="eyebrow">For funds</p>
-        <h3>Quarterly portfolio briefing</h3>
-        <p>What changed in AI and cyber policy, and what it means for your holdings.</p>
-      </div>
-    </div>
-
-    <div class="retainers" id="retainers">
-      <article class="retainer">
-        <p class="num">01 · Retainer</p>
-        <h3>Public trust</h3>
-        <p>Policymakers, journalists and enterprise buyers understand what you do and trust it.</p>
-        <ul>
-          <li>The core story, written down</li>
-          <li>Two articles drafted and pitched each quarter</li>
-          <li>Briefing materials for your team</li>
-          <li>A communications plan for a bad day</li>
-        </ul>
-      </article>
-      <article class="retainer">
-        <p class="num">02 · Retainer</p>
-        <h3>Policy and standards</h3>
-        <p>You know which rules are coming, and your expertise reaches the people writing them.</p>
-        <ul>
-          <li>A monthly note on what changed</li>
-          <li>Written input to public requests</li>
-          <li>A plan for which standards efforts to join</li>
-          <li>Seminars co-hosted with think tanks and universities</li>
-        </ul>
-      </article>
-      <article class="retainer">
-        <p class="num">03 · Retainer</p>
-        <h3>Regulatory readiness</h3>
-        <p>I find the rule or attestation that would stall a deal and get it handled first.</p>
-        <ul>
-          <li>A quarterly register of the rules that affect you</li>
-          <li>Covers the AI Action Plan, EU AI Act, state laws, FedRAMP, export controls and the FCC Covered List</li>
-          <li>One readiness project at a time, run with your counsel or assessor</li>
-        </ul>
-      </article>
-      <article class="retainer">
-        <p class="num">04 · Retainer</p>
-        <h3>Federal go-to-market</h3>
-        <p>Conversations and pilots with the Department of War, CISA, DARPA, the national labs and the primes, sooner than you'd get them alone.</p>
-        <ul>
-          <li>A map of the offices and programs worth pursuing</li>
-          <li>A memo on the contracting route</li>
-          <li>Introductions where there's a real fit</li>
-          <li>Prep and a debrief for every meeting</li>
-        </ul>
-      </article>
-    </div>
-    <p class="combine">Most companies need more than one. Selling to government usually takes federal go-to-market and public trust work together. Raising a round usually calls for regulatory readiness. A new category with unwritten rules calls for policy and standards.</p>
-
-    <p class="rates">I also take fixed-fee projects, advisory days and speaking engagements. <a href="mailto:daria@techpointe.ai?subject=techpointe%20rates">Email me for rates and terms</a>.</p>
-  </div>
+<section id="about" style="border-top: 1px solid #d6cfc2">
+<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 88px">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">About</h2>
+<p style="margin: 0; max-width: 860px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.25">techpointe works where tech and policy intersect.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 40px 80px; margin-top: 12px">
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #45413b; text-wrap: pretty">It is an advisory practice for venture-backed AI and security companies, led by Daria Bahrami. The work combines policy positioning and market intelligence, and draws on partnerships with think tanks and universities in Washington, DC.</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">Daria Bahrami · Founder &amp; Principal</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #45413b; text-wrap: pretty">I've worked on both sides of tech and policy. Good security companies are getting drowned out in a crowded market, and I help them earn the trust of the buyers and agencies that decide their future. I track where the market and the politics are heading every day, so the positioning we build still holds when they shift.</p>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 64px 80px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">Selected writing</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://dash.harvard.edu/entities/publication/1fefb85d-bb10-4f2f-87f3-dc98e9c0ceef" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">The End of the Gray Zone? How AI-Enabled Cyber Rivals Kinetic Capabilities</a><span style="font-size: 14px; color: #6b665e">Harvard Technology &amp; National Security Journal · 2026</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://warontherocks.com/2025/08/spains-huawei-deal-is-a-wake-up-call-for-u-s-federal-procurement-reform/" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Spain's Huawei Deal is a Wake-Up Call for U.S. Federal Procurement Reform</a><span style="font-size: 14px; color: #6b665e">War on the Rocks · 2025</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://www.uscybersecurity.net/csmag/top-10-ai-words-to-watch/" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Top 10 AI Words to Watch (And Why Half of Them Do Not Have Real Definitions Yet)</a><span style="font-size: 14px; color: #6b665e">United States Cybersecurity Magazine · 2025</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://dreadnode.io/blog" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">From Compute to Congress</a><span style="font-size: 14px; color: #6b665e">Dreadnode · 2025–2026</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; border-bottom: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://machinespeed.techpointe.ai/" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Machine Speed</a><span style="font-size: 14px; color: #6b665e">AI and cyber policy board and newsletter · 2025–present</span></li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">Selected talks</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://ringzer0.training/countermeasure26-keynote-by-daria-bahrami-dreadnode/" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Keynote: At the Edge: The Rising Cost of Our Cyber Pain Threshold</a><span style="font-size: 14px; color: #6b665e">Ringzer0 COUNTERMEASURE · 2026</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://www.atlanticcouncil.org/event/data-governance-for-ai-and-healthcare-from-washington-to-beijing/" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Data Governance for AI and Healthcare</a><span style="font-size: 14px; color: #6b665e">Atlantic Council · 2026</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://zenity.io/resources/webinars/anticipating-ai-regulations" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Anticipating AI Regulations: Governing Agents Ahead of Time</a><span style="font-size: 14px; color: #6b665e">Zenity webinar · 2026</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><a href="https://cyberscoop.com/radio/daria-bahrami-dreadnode-ai-action-plan/" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Inside the AI Action Plan</a><span style="font-size: 14px; color: #6b665e">CyberScoop Safe Mode podcast · 2025</span></li>
+<li style="padding: 20px 0; border-top: 1px solid #d6cfc2; border-bottom: 1px solid #d6cfc2; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.3">Guest lectures on AI security and cyber policy</span><span style="font-size: 14px; color: #6b665e">American University · 2025, 2026</span></li>
+</ul>
+</div>
+</div>
+</div>
 </section>
 
-<section id="guardrails" aria-labelledby="guardrails-h">
-  <div class="wrap">
-    <p class="eyebrow">How I work</p>
-    <h2 id="guardrails-h">Four rules, written into every engagement letter</h2>
-    <div class="guards">
-      <div>
-        <h3>One client per opportunity</h3>
-        <p>I never represent two companies for the same buyer, program or partnership.</p>
-      </div>
-      <div>
-        <h3>No lobbying</h3>
-        <p>I don't contact Congress or senior officials for clients. I prepare you, and you make the case.</p>
-      </div>
-      <div>
-        <h3>Conflicts checked</h3>
-        <p>I check before every engagement, and tell you before I take on a direct competitor.</p>
-      </div>
-      <div>
-        <h3>Client work stays separate</h3>
-        <p>Everything you share stays confidential and is never used for another client.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="contact" aria-labelledby="contact-h">
-  <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <h2 id="contact-h">Send me the company. I'll tell you if I can help.</h2>
-    <div class="row">
-      <div class="box mail-box">
-        <a class="mail" href="mailto:daria@techpointe.ai?subject=techpointe%20intro">daria@techpointe.ai</a>
-        <p class="fine">The first call is free. You'll leave with a one-page proposal or a referral to someone better suited.</p>
-      </div>
-      <div class="box signup">
-        <p><strong>Once a month by email.</strong> One piece on what the month's developments add up to.</p>
-        <a class="btn ghost" href="https://newsletter.techpointe.ai/subscribe">Subscribe to the newsletter&nbsp;↗</a>
-      </div>
-    </div>
-  </div>
+<section id="contact" style="background: #5a121d; color: #f6f3ec">
+<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
+<h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Contact</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 56px 80px">
+<div style="border-top: 1px solid #b26974; padding-top: 28px; display: flex; flex-direction: column; gap: 16px">
+<a href="mailto:daria@techpointe.ai?subject=techpointe%20intro" style="font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.2; overflow-wrap: anywhere">daria@techpointe.ai</a>
+<p style="margin: 0; max-width: 460px; color: #ecd9dc; text-wrap: pretty">The first call is free. You'll leave with a one-page proposal or a referral to someone better suited.</p>
+</div>
+<div style="border-top: 1px solid #b26974; padding-top: 28px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; max-width: 460px; color: #ecd9dc; text-wrap: pretty"><strong style="color: #f6f3ec; font-weight: 600">Once a month by email.</strong> One piece on what the month's developments add up to.</p>
+<a href="https://newsletter.techpointe.ai/subscribe" style="font-weight: 600; padding: 10px 0">Subscribe to the newsletter ↗</a>
+</div>
+</div>
+</div>
 </section>
 
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <p><a href="/">techpointe</a> · <a href="https://machinespeed.techpointe.ai/">Machine Speed</a> · <a href="https://newsletter.techpointe.ai/">Newsletter</a></p>
-    <p>© 2026 techpointe · Where tech and policy meet · <a href="mailto:daria@techpointe.ai">daria@techpointe.ai</a></p>
-  </div>
+<footer style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 40px clamp(24px, 4vw, 40px) 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; font-size: 14px; color: #6b665e">
+<p style="margin: 0"><a href="/">techpointe</a> · <a href="https://machinespeed.techpointe.ai/">Machine Speed</a> · <a href="https://newsletter.techpointe.ai/">Newsletter</a></p>
+<p style="margin: 0">© 2026 techpointe · Where tech and policy intersect · <a href="mailto:daria@techpointe.ai">daria@techpointe.ai</a></p>
 </footer>
 
+</div>
 </body>
 </html>
