@@ -41,6 +41,20 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 .skip { position: absolute; left: -9999px; top: 0; background: #1c1917; color: #f6f3ec; padding: 12px 16px; font: 600 15px/1 Inter, system-ui, sans-serif; z-index: 10; }
 .skip:focus { left: 8px; top: 8px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 640px) {
+  header nav { gap: 2px 20px !important; font-size: 14px !important; }
+  header nav a[href*="machinespeed"] { display: none; }
+  main h1 br { display: none; }
+  main h1 { text-wrap: balance; }
+  main > section:first-child > p:first-child { font-size: 12px !important; letter-spacing: 0.14em !important; text-wrap: balance; }
+  .m-sec { gap: 36px !important; padding-top: 44px !important; padding-bottom: 44px !important; }
+  .m-svc { padding: 22px 0 8px !important; gap: 10px !important; }
+  .m-area { padding: 20px 0 !important; }
+  .m-card { border: 1px solid #d6cfc2 !important; background: transparent !important; padding: 22px !important; }
+  .m-prev { flex-basis: 100% !important; padding-left: 0 !important; border-left: 0 !important; }
+  .m-rule { flex-basis: 100% !important; padding-top: 14px !important; }
+}
 </style>
 </head>
 <body>
@@ -119,7 +133,7 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 <section style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 48px clamp(24px, 4vw, 40px) clamp(48px, 6vw, 80px); display: flex; flex-direction: column; gap: 28px">
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #6d242f">A boutique advisory for AI and security companies</p>
 <div style="position: relative">
-<h1 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(34px, 4.1vw, 60px); line-height: 1.06; letter-spacing: -0.01em">Policy positioning and market intelligence<br>for AI and security companies.</h1>
+<h1 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(34px, 4.1vw, 60px); line-height: 1.06; letter-spacing: -0.01em">Policy positioning and market intelligence <br>for AI and security companies.</h1>
 </div>
 <div style="margin-top: 20px; padding-top: 28px; border-top: 1px solid #d6cfc2; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px">
 <img src="daria.jpg" alt="Daria Bahrami speaking at an event" width="72" height="72" style="flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; object-fit: cover">
@@ -127,7 +141,7 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 <p style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 24px; line-height: 1.15">Daria Bahrami</p>
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e; white-space: nowrap">Founder &amp; Principal</p>
 </div>
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding-left: 28px; border-left: 1px solid #d6cfc2">
+<div class="m-prev" style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding-left: 28px; border-left: 1px solid #d6cfc2">
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">Previously</p>
 <p style="margin: 0; font-size: 16px">Dreadnode · DARPA AI Cyber Challenge · Deloitte Global · R Street Institute · National Geographic Society</p>
 </div>
@@ -135,18 +149,18 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 </section>
 
 <section id="offer" style="border-top: 1px solid #d6cfc2">
-<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
+<div class="m-sec" style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Services</h2>
 <a href="mailto:daria@techpointe.ai?subject=techpointe%20intro" style="display: inline-block; background: #5a121d; color: #f6f3ec; font-weight: 600; font-size: 16px; padding: 14px 24px; border-radius: 2px; text-decoration: none">Start a conversation</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 32px">
-<div style="border-top: 2px solid #1c1917; padding: 32px 32px 40px 0; display: flex; flex-direction: column; gap: 16px">
+<div class="m-svc" style="border-top: 2px solid #1c1917; padding: 32px 32px 40px 0; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">01</p>
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 30px; line-height: 1.15">Policy positioning</h3>
 <p style="margin: 0; text-wrap: pretty">Where your company stands with the people who write the rules and the people who buy under them.</p>
 </div>
-<div style="border-top: 2px solid #1c1917; padding: 32px 32px 40px 0; display: flex; flex-direction: column; gap: 16px">
+<div class="m-svc" style="border-top: 2px solid #1c1917; padding: 32px 32px 40px 0; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #6b665e">02</p>
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 30px; line-height: 1.15">Market intelligence</h3>
 <p style="margin: 0; text-wrap: pretty">Where the market and the politics are heading, tracked every day.</p>
@@ -162,22 +176,22 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 
 <section id="work">
 <div style="background: #1c1917; color: #f6f3ec">
-<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 64px">
+<div class="m-sec" style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 64px">
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Where I help</h2>
 <div style="display: flex; flex-direction: column">
-<article style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<article class="m-area" style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
 <h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Public trust</h3>
 <p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Tell your story in a crowded market and stand out with distinction.</p>
 </article>
-<article style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<article class="m-area" style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
 <h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Regulatory readiness</h3>
 <p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Align your product and services with evolving compliance requirements.</p>
 </article>
-<article style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<article class="m-area" style="border-top: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
 <h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Federal go-to-market</h3>
 <p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Map your federal plan to open opportunities in government, defense and critical infrastructure.</p>
 </article>
-<article style="border-top: 1px solid #6b665e; border-bottom: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
+<article class="m-area" style="border-top: 1px solid #6b665e; border-bottom: 1px solid #6b665e; padding: 30px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 80px">
 <h3 style="margin: 0; flex: 0 0 280px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 28px; line-height: 1.2">Policy and standards</h3>
 <p style="margin: 0; flex: 1 1 420px; min-width: 0; font-size: 17px; color: #e3ddd2">Engage the DC policy and research community through trusted think tank and university partners.</p>
 </article>
@@ -186,20 +200,20 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 </div>
 </div>
 
-<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 56px">
+<div class="m-sec" style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 56px">
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Ways to work together</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 32px">
-<div style="box-sizing: border-box; border: 1px solid #b26974; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
+<div class="m-card" style="box-sizing: border-box; border: 1px solid #b26974; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6d242f">$12,500 fixed · one month</p>
 <h4 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Sprint</h4>
 <p style="margin: 0; text-wrap: pretty"><strong style="font-weight: 600">Messaging:</strong> the company's core story and the briefings built from it. <strong style="font-weight: 600">Procurement:</strong> which government buyers to pursue, how to reach them and what could block the sale.</p>
 </div>
-<div style="box-sizing: border-box; border: 1px solid #b26974; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
+<div class="m-card" style="box-sizing: border-box; border: 1px solid #b26974; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6d242f">Ongoing</p>
 <h4 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Retainer</h4>
 <p style="margin: 0; text-wrap: pretty">Continuing work in one or more of the four areas above.</p>
 </div>
-<div style="box-sizing: border-box; background: #ece7dc; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
+<div class="m-card" style="box-sizing: border-box; background: #ece7dc; padding: clamp(28px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #5f5a52">For funds</p>
 <h4 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Quarterly portfolio briefing</h4>
 <p style="margin: 0; text-wrap: pretty">What changed in AI and cyber policy, and what it means for your holdings.</p>
@@ -210,14 +224,14 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 </section>
 
 <section id="how" style="border-top: 1px solid #d6cfc2">
-<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
+<div class="m-sec" style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">How I work</h2>
 <div style="display: flex; flex-direction: column; gap: 40px">
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 32px 48px">
-<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">No lobbying</li>
-<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">Conflict of interest review</li>
-<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">Confidentiality</li>
-<li style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">One client per opportunity</li>
+<li class="m-rule" style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">No lobbying</li>
+<li class="m-rule" style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">Conflict of interest review</li>
+<li class="m-rule" style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">Confidentiality</li>
+<li class="m-rule" style="flex: 1 1 auto; white-space: nowrap; border-top: 2px solid #1c1917; padding-top: 20px; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.2">One client per opportunity</li>
 </ul>
 <p style="margin: 0; max-width: 760px; color: #45413b; text-wrap: pretty">Need lobbying or other representation? I'll refer you to a firm that does it.</p>
 </div>
@@ -225,7 +239,7 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 </section>
 
 <section id="about" style="border-top: 1px solid #d6cfc2">
-<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 88px">
+<div class="m-sec" style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 88px">
 <div style="display: flex; flex-direction: column; gap: 28px">
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">About</h2>
 <div style="display: flex; flex-direction: column; gap: 28px; margin-top: 12px">
@@ -271,7 +285,7 @@ a:focus-visible { outline: 2px solid #5b2ee0; outline-offset: 3px; }
 </section>
 
 <section id="contact" style="background: #5a121d; color: #f6f3ec">
-<div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
+<div class="m-sec" style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 6vw, 80px) clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 72px">
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em">Contact</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 56px 80px">
 <div style="border-top: 1px solid #b26974; padding-top: 28px; display: flex; flex-direction: column; gap: 16px">
